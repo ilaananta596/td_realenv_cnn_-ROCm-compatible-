@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+outputs/
+*.pyc
+*.pyo
+*.pyd
+run_smoke_pipeline.sh
+*.out
+*.err
+*.log
+single_enduro_test/
+Miniconda3-latest-Linux-x86_64.sh
+smoke_outputs*
+single_enduro_run/
